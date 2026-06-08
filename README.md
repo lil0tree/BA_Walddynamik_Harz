@@ -29,6 +29,10 @@ Sie nutzen die ArcGIS-eigene Python-Bibliothek **`arcpy`** sowie die Erweiterung
 *Spatial Analyst / Image Analyst* und können daher nicht ohne ArcGIS Pro ausgeführt
 werden.
 
+**SQL-Datenbank aus [Sentinel-2 machine learning dataset for tree species classification in Germany](https://www.openagrar.de/receive/openagrar_mods_00094435):**
+Außerdem muss der folgende SQL-Datensatz herruntergeladen, entpackt und an einem lesbaren Ort im System abgelegt werden.
+
+
 Verwendete Python-Pakete:
 
 - `arcpy` (Teil von ArcGIS Pro)
